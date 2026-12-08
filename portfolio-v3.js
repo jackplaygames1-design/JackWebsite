@@ -427,6 +427,10 @@
   }
 
   async function boot() {
+    (window.portfolioCredits || []).forEach((item) => creditGrid.append(createCreditCard(item)));
+    const initialView = location.hash.replace("#", "").toLowerCase();
+    setView(["all", "artwork", "wips", "resume"].includes(initialView) ? initialView : "all", false);
+
     try {
       await (window.portfolioBootstrapPromise || Promise.resolve());
     } catch (error) {
@@ -441,13 +445,10 @@
     renderTimeline(allGrid, state.projects, "No projects are available yet.");
     renderTimeline(selectedGrid, state.projects.filter((project) => project.featured), "No selected projects are available yet.");
     renderTimeline(wipGrid, state.projects.filter((project) => project.availableStages.some((stage) => ["texture-lookdev", "process", "wip"].includes(stage))), "No process media is available yet.");
-    (window.portfolioCredits || []).forEach((item) => creditGrid.append(createCreditCard(item)));
 
     document.getElementById("portfolioProjectCount").textContent = String(state.projects.length);
     document.getElementById("portfolioMediaCount").textContent = String(state.projects.reduce((sum, project) => sum + project.media.length, 0));
 
-    const initialView = location.hash.replace("#", "").toLowerCase();
-    setView(["all", "artwork", "wips", "resume"].includes(initialView) ? initialView : "all", false);
     const requestedProject = new URLSearchParams(location.search).get("project");
     if (requestedProject) openProject(requestedProject);
   }
