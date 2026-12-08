@@ -230,6 +230,10 @@
       {
         "src": "16-rig.jpg",
         "label": "Deform skeleton"
+      },
+      {
+        "src": "clay-35-01.jpg",
+        "label": "Duct-taped mannequin"
       }
     ]
   },
@@ -492,16 +496,6 @@
       {
         "src": "38-rig.jpg",
         "label": "Deform skeleton"
-      }
-    ]
-  },
-  {
-    "name": "Straggler — male variant",
-    "spoiler": false,
-    "media": [
-      {
-        "src": "clay-35-01.jpg",
-        "label": "Model"
       }
     ]
   },

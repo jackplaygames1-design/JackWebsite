@@ -33,7 +33,7 @@ function addCharacter(character, index) {
   (misc.has(character.name) ? miscGallery : gallery).append(details);
 }
 
-fetch("fret-gallery/gallery-refresh.json")
+fetch("fret-gallery/gallery-refresh.json?v=20261208-mannequin")
   .then((response) => {
     if (!response.ok) throw new Error("Gallery unavailable");
     return response.json();
