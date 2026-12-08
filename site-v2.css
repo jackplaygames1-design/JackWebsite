@@ -684,3 +684,35 @@ body.v2-site:not(.v2-fret) {
   border-radius: .4rem; background: #6d1122; color: #fff; cursor: pointer;
 }
 .fret-viewer button:disabled { opacity: .4; cursor: default; }
+
+/* Artwork and project credits */
+.work-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+  align-items: center;
+  gap: clamp(24px, 5vw, 80px);
+  padding-block: clamp(32px, 4vw, 64px);
+}
+.work-hero h1 { font-size: clamp(3rem, 6vw, 6.2rem); line-height: .98; letter-spacing: -.06em; }
+.work-hero-foot { display: grid; gap: 14px; margin-top: 24px; }
+.work-cover { display: grid; overflow: hidden; border-radius: var(--radius); color: #fff; text-decoration: none; background: #100e14; }
+.work-cover img { width: 100%; height: clamp(200px, 23vw, 350px); object-fit: contain; }
+.work-cover span { padding: 12px 18px; border-top: 1px solid #38313a; font-size: .86rem; }
+.work-cover strong { margin-right: 12px; }
+.portfolio-credit-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); align-items: stretch; }
+.portfolio-credit-card { display: flex; flex-direction: column; border: 1px solid var(--line); }
+.portfolio-credit-media { min-height: 0; aspect-ratio: 16 / 10; background: #09090b; }
+.portfolio-credit-media img { width: 100%; height: 100%; object-fit: contain; }
+.portfolio-credit-copy { flex: 1; padding: clamp(20px, 2vw, 30px); }
+.portfolio-credit-title { margin-top: 16px; font-size: clamp(1.65rem, 2.5vw, 2.5rem); line-height: 1.05; }
+.portfolio-credit-text { font-size: .95rem; margin: 14px 0 22px; }
+.portfolio-credit-role, .portfolio-credit-link { font-size: .87rem; }
+.portfolio-content, .work-next, .home-contact { padding-block: clamp(36px, 5vw, 78px); }
+.home-contact { min-height: 0; }
+.home-contact h2, .work-next h2 { font-size: clamp(2.6rem, 5vw, 5rem); }
+.portfolio-post-image { width: 100%; }
+.hero-copy .hero-intro, .about-v2-story p { max-width: 62ch; }
+@media (max-width: 700px) {
+  .work-hero { grid-template-columns: 1fr; }
+  .work-cover img { height: 190px; }
+}
