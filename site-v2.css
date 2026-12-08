@@ -633,26 +633,54 @@ body.v2-site:not(.v2-fret) {
   font-size: clamp(3.6rem, 13vw, 12rem);
   line-height: .85;
 }
+.v2-fret, .v2-fret .fret-v2-page { background: #080808; }
+.v2-fret .fret-v2-overlay { background: linear-gradient(0deg, #080808 3%, #49000b52 85%); }
+.v2-fret .fret-v2-contribution { background: #180509; }
+.v2-fret .fret-v2-next { background: #650c19; }
+.v2-fret .fret-header .nav-cta, .v2-fret .fret-button {
+  color: #fff; background: #9d142b; border-color: #d4354c;
+}
+.v2-fret .fret-v2-page .eyebrow { color: #ff687a; }
+.v2-fret .launch-work {
+  display: block;
+  background: linear-gradient(160deg, #26060b, #0b090a 34%);
+  border-block: 1px solid #57111d;
+  padding-block: clamp(3rem, 7vw, 7rem);
+}
+.launch-work p { max-width: 62ch; color: #ded1d3; }
+.launch-work h3 { margin-block: 2.5rem 1rem; }
 .launch-gallery {
   display: grid;
-  gap: .75rem;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 155px), 1fr));
+  gap: clamp(.6rem, 1.25vw, 1rem);
 }
-.launch-gallery details {
-  background: #180d10;
-  border: 1px solid #763e37;
-  border-radius: .5rem;
-  padding: 1rem;
+.fret-gallery-card {
+  min-width: 0; padding: 0 0 .85rem; overflow: hidden; text-align: left;
+  background: #130e10; color: #fff; border: 1px solid #54232c;
+  border-radius: .65rem; cursor: pointer;
 }
-.launch-gallery summary {
-  color: #ffbd91;
-  cursor: pointer;
-  font-weight: 750;
+.fret-gallery-card:hover, .fret-gallery-card:focus-visible { border-color: #ff526a; }
+.fret-gallery-preview {
+  display: grid; place-items: center; aspect-ratio: 1; overflow: hidden;
+  background: radial-gradient(ellipse at center, #4c0c19, #17070a);
+  color: #ff9ba8; font-weight: 800; letter-spacing: .12em; text-transform: uppercase;
 }
-.launch-gallery figure {
-  margin: 1rem 0 0;
+.fret-gallery-preview img { height: 100%; object-fit: contain; }
+.fret-gallery-card strong, .fret-gallery-card small { display: block; margin: .55rem .7rem 0; }
+.fret-gallery-card small { color: #ddadb4; }
+.fret-viewer {
+  width: min(760px, calc(100% - 1rem)); max-height: 95dvh;
+  padding: clamp(.65rem, 2vw, 1.25rem); color: #fff; background: #0e0b0c;
+  border: 1px solid #a7283e; border-radius: .85rem;
 }
-.launch-gallery img {
-  display: block;
-  width: 100%;
-  height: auto;
+.fret-viewer::backdrop { background: #000d; }
+.fret-viewer header, .fret-viewer nav { display: flex; align-items: center; justify-content: space-between; gap: .75rem; }
+.fret-viewer h2 { margin: 0; font-size: clamp(1.1rem, 3vw, 1.6rem); }
+.fret-viewer figure { margin: .75rem 0; }
+.fret-viewer img { height: min(58dvh, 620px); object-fit: contain; background: #070707; }
+.fret-viewer figcaption { padding: .65rem .8rem; background: #24090f; font-weight: 700; }
+.fret-viewer button {
+  min-width: 44px; min-height: 44px; border: 1px solid #bb374e;
+  border-radius: .4rem; background: #6d1122; color: #fff; cursor: pointer;
 }
+.fret-viewer button:disabled { opacity: .4; cursor: default; }

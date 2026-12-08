@@ -14,7 +14,7 @@
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="canonical" href="https://jacksockwell.com/dont-fret.html" />
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
-  <link rel="stylesheet" href="site-v2.css?v=20261208-fret" />
+  <link rel="stylesheet" href="site-v2.css?v=20261208-red-gallery" />
 </head>
 <body class="v2-site v2-fret">
   <a class="skip-link" href="#main-content">Skip to content</a>
@@ -72,6 +72,22 @@
       </div>
     </section>
 
+    <dialog class="fret-viewer" id="fret-viewer" aria-labelledby="fret-viewer-title">
+      <header>
+        <h2 id="fret-viewer-title"></h2>
+        <form method="dialog"><button aria-label="Close viewer">×</button></form>
+      </header>
+      <figure>
+        <img id="fret-viewer-image" alt="" />
+        <figcaption id="fret-viewer-caption" aria-live="polite"></figcaption>
+      </figure>
+      <nav aria-label="Gallery images">
+        <button type="button" data-step="-1" aria-label="Previous image">←</button>
+        <span id="fret-viewer-count"></span>
+        <button type="button" data-step="1" aria-label="Next image">→</button>
+      </nav>
+    </dialog>
+
     <section class="fret-v2-gallery" aria-label="Official Don't Fret preview images">
       <figure class="fret-preview-main"><img src="dont-fret-preview-01.jpg" alt="Official Don't Fret game preview" loading="lazy" /></figure>
       <figure><img src="dont-fret-preview-02.jpg" alt="Official Don't Fret atmospheric game preview" loading="lazy" /></figure>
@@ -118,6 +134,6 @@
     <p>&copy; 2026 Jack Sockwell</p>
     <div><a href="index.html">Home</a><a href="portfolio.html">Work</a><a href="about.html#contact-panel">Contact</a></div>
   </footer>
-  <script defer src="fret-gallery.js?v=20261208-preview-repair"></script>
+  <script defer src="fret-gallery.js?v=20261208-red-gallery"></script>
 </body>
 </html>

@@ -9,29 +9,64 @@ const withheld = new Set([
 ]);
 const misc = new Set(["Fret — damaged upper body", "Fret — damaged lower body", "Hurdy Gurdy bobblehead"]);
 
-function addCharacter(character, index) {
-  const details = document.createElement("details");
-  const summary = document.createElement("summary");
-  const spoilerLabel = `Reveal character spoiler ${index + 1}`;
-  summary.textContent = character.spoiler ? spoilerLabel : character.name;
-  details.append(summary);
-  details.addEventListener("toggle", () => {
-    if (character.spoiler) summary.textContent = details.open ? "Hide character spoiler" : spoilerLabel;
-    if (!details.open || details.querySelector("figure")) return;
-    const heading = document.createElement("h3");
-    heading.textContent = character.name;
-    details.append(heading);
-    for (const media of character.media) {
-      const figure = document.createElement("figure");
-      const image = document.createElement("img");
-      image.src = new URL(media.src, new URL("fret-gallery/", document.baseURI)).href;
-      image.alt = `${character.name} — ${media.label}`;
-      image.loading = "lazy";
-      figure.append(image);
-      details.append(figure);
-    }
+const viewer = document.querySelector("#fret-viewer");
+const viewerImage = viewer.querySelector("img");
+const arrows = [...viewer.querySelectorAll("[data-step]")];
+let activeCharacter;
+let activeIndex = 0;
+
+function mediaTitle(media) {
+  if (media.label === "Model" || media.label === "Model study") return "Character model";
+  if (media.label === "Deform skeleton") return "Rig · Deform skeleton";
+  return media.label;
+}
+
+function showImage(index) {
+  const { name, media } = activeCharacter;
+  activeIndex = (index + media.length) % media.length;
+  const item = media[activeIndex];
+  viewerImage.src = "fret-gallery/" + item.src;
+  viewerImage.alt = `${name} — ${mediaTitle(item)}`;
+  viewer.querySelector("figcaption").textContent = mediaTitle(item);
+  viewer.querySelector("#fret-viewer-count").textContent = `${activeIndex + 1} / ${media.length}`;
+  arrows.forEach((arrow) => { arrow.disabled = media.length < 2; });
+}
+
+arrows.forEach((arrow) => arrow.addEventListener("click", () => showImage(activeIndex + Number(arrow.dataset.step))));
+viewer.addEventListener("keydown", (event) => {
+  if (event.key !== "ArrowLeft" && event.key !== "ArrowRight") return;
+  event.preventDefault();
+  showImage(activeIndex + (event.key === "ArrowLeft" ? -1 : 1));
+});
+viewer.addEventListener("close", () => viewerImage.removeAttribute("src"));
+
+function addCharacter(character) {
+  const card = document.createElement("button");
+  card.type = "button";
+  card.className = "fret-gallery-card";
+  const preview = document.createElement("span");
+  preview.className = "fret-gallery-preview";
+  if (character.spoiler) {
+    preview.textContent = "Spoiler";
+  } else {
+    const image = document.createElement("img");
+    image.src = "fret-gallery/" + character.media[0].src;
+    image.alt = "";
+    image.loading = "lazy";
+    preview.append(image);
+  }
+  const title = document.createElement("strong");
+  title.textContent = character.spoiler ? "Reveal character" : character.name;
+  const count = document.createElement("small");
+  count.textContent = `${character.media.length} ${character.media.length === 1 ? "view" : "views"}`;
+  card.append(preview, title, count);
+  card.addEventListener("click", () => {
+    activeCharacter = character;
+    viewer.querySelector("h2").textContent = character.name;
+    showImage(0);
+    viewer.showModal();
   });
-  (misc.has(character.name) ? miscGallery : gallery).append(details);
+  (misc.has(character.name) ? miscGallery : gallery).append(card);
 }
 
 fetch("fret-gallery/gallery-refresh.json?v=20261208-preview-repair")
@@ -40,10 +75,8 @@ fetch("fret-gallery/gallery-refresh.json?v=20261208-preview-repair")
     return response.json();
   })
   .then((characters) => {
-    characters.filter(({ name }) => !withheld.has(name))
+    characters.filter(({ name, media }) => !withheld.has(name) && media.length)
       .forEach(addCharacter);
-    const first = gallery.querySelector("details");
-    if (first && !characters[0].spoiler) first.open = true;
   })
   .catch(() => {
     gallery.textContent = "The character gallery is currently unavailable.";
