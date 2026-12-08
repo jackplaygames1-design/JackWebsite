@@ -1,6 +1,7 @@
 const gallery = document.querySelector("#fret-character-gallery");
 const miscGallery = document.querySelector("#fret-misc-gallery");
 const withheld = new Set([
+  "Mr. Half — split variant",
   "Mother",
   "Conductor Boss — alternate phase",
   "Straggler",
@@ -33,7 +34,7 @@ function addCharacter(character, index) {
   (misc.has(character.name) ? miscGallery : gallery).append(details);
 }
 
-fetch("fret-gallery/gallery-refresh.json?v=20261208-mannequin")
+fetch("fret-gallery/gallery-refresh.json?v=20261208-preview-repair")
   .then((response) => {
     if (!response.ok) throw new Error("Gallery unavailable");
     return response.json();
