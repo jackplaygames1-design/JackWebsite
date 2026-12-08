@@ -1,0 +1,578 @@
+[
+  {
+    "name": "Fret",
+    "spoiler": false,
+    "media": [
+      {
+        "src": "clay-01-01.jpg",
+        "label": "Model"
+      }
+    ]
+  },
+  {
+    "name": "The Conductor",
+    "spoiler": false,
+    "media": [
+      {
+        "src": "clay-02-01.jpg",
+        "label": "Model"
+      },
+      {
+        "src": "03-rig.jpg",
+        "label": "Deform skeleton"
+      }
+    ]
+  },
+  {
+    "name": "The Janitor",
+    "spoiler": false,
+    "media": [
+      {
+        "src": "clay-03-01.jpg",
+        "label": "Model"
+      },
+      {
+        "src": "04-rig.jpg",
+        "label": "Deform skeleton"
+      }
+    ]
+  },
+  {
+    "name": "Hurdy Gurdy",
+    "spoiler": false,
+    "media": [
+      {
+        "src": "clay-04-01.jpg",
+        "label": "Model"
+      },
+      {
+        "src": "05-rig.jpg",
+        "label": "Deform skeleton"
+      }
+    ]
+  },
+  {
+    "name": "The Organist",
+    "spoiler": false,
+    "media": [
+      {
+        "src": "clay-05-01.jpg",
+        "label": "Model"
+      },
+      {
+        "src": "06-rig.jpg",
+        "label": "Deform skeleton"
+      }
+    ]
+  },
+  {
+    "name": "Metro",
+    "spoiler": false,
+    "media": [
+      {
+        "src": "clay-06-01.jpg",
+        "label": "Model"
+      },
+      {
+        "src": "07-rig.jpg",
+        "label": "Deform skeleton"
+      }
+    ]
+  },
+  {
+    "name": "Root Note",
+    "spoiler": false,
+    "media": [
+      {
+        "src": "clay-07-01.jpg",
+        "label": "Low-poly model"
+      },
+      {
+        "src": "clay-07-02.jpg",
+        "label": "High-poly sculpt"
+      }
+    ]
+  },
+  {
+    "name": "Ms. Whole",
+    "spoiler": false,
+    "media": [
+      {
+        "src": "clay-08-01.jpg",
+        "label": "Model"
+      },
+      {
+        "src": "09-rig.jpg",
+        "label": "Deform skeleton"
+      }
+    ]
+  },
+  {
+    "name": "Spores",
+    "spoiler": false,
+    "media": [
+      {
+        "src": "clay-09-01.jpg",
+        "label": "Model"
+      },
+      {
+        "src": "10-rig.jpg",
+        "label": "Deform skeleton"
+      }
+    ]
+  },
+  {
+    "name": "Tapehead",
+    "spoiler": false,
+    "media": [
+      {
+        "src": "clay-10-01.jpg",
+        "label": "Model"
+      },
+      {
+        "src": "11-rig.jpg",
+        "label": "Deform skeleton"
+      }
+    ]
+  },
+  {
+    "name": "Corrupted Hurdy",
+    "spoiler": true,
+    "media": [
+      {
+        "src": "clay-11-01.jpg",
+        "label": "Model"
+      },
+      {
+        "src": "12-rig.jpg",
+        "label": "Deform skeleton"
+      }
+    ]
+  },
+  {
+    "name": "Frozen Missing",
+    "spoiler": false,
+    "media": [
+      {
+        "src": "clay-12-01.jpg",
+        "label": "Default model"
+      },
+      {
+        "src": "clay-12-02.jpg",
+        "label": "Alpha low-poly"
+      },
+      {
+        "src": "clay-12-03.jpg",
+        "label": "Alpha high-poly"
+      }
+    ]
+  },
+  {
+    "name": "Nurse Vialynn",
+    "spoiler": false,
+    "media": [
+      {
+        "src": "clay-13-01.jpg",
+        "label": "Model"
+      },
+      {
+        "src": "14-rig.jpg",
+        "label": "Deform skeleton"
+      }
+    ]
+  },
+  {
+    "name": "Conductor Boss",
+    "spoiler": true,
+    "media": [
+      {
+        "src": "clay-14-01.jpg",
+        "label": "Phase 1 model"
+      },
+      {
+        "src": "clay-14-02.jpg",
+        "label": "Phase 1 high-poly"
+      },
+      {
+        "src": "clay-14-03.jpg",
+        "label": "Phase 2 model"
+      },
+      {
+        "src": "clay-14-04.jpg",
+        "label": "Phase 2 high-poly"
+      },
+      {
+        "src": "clay-14-05.jpg",
+        "label": "Phase 3 model"
+      },
+      {
+        "src": "clay-14-06.jpg",
+        "label": "Phase 3 high-poly"
+      },
+      {
+        "src": "clay-14-07.jpg",
+        "label": "Phase 4 model"
+      },
+      {
+        "src": "clay-14-08.jpg",
+        "label": "Phase 4 high-poly"
+      }
+    ]
+  },
+  {
+    "name": "Mannequin",
+    "spoiler": false,
+    "media": [
+      {
+        "src": "clay-15-01.jpg",
+        "label": "Model"
+      },
+      {
+        "src": "16-rig.jpg",
+        "label": "Deform skeleton"
+      }
+    ]
+  },
+  {
+    "name": "Conundrum",
+    "spoiler": false,
+    "media": [
+      {
+        "src": "clay-16-01.jpg",
+        "label": "Model"
+      },
+      {
+        "src": "17-rig.jpg",
+        "label": "Deform skeleton"
+      }
+    ]
+  },
+  {
+    "name": "Meatball",
+    "spoiler": false,
+    "media": [
+      {
+        "src": "clay-17-01.jpg",
+        "label": "Model"
+      },
+      {
+        "src": "18-rig.jpg",
+        "label": "Deform skeleton"
+      }
+    ]
+  },
+  {
+    "name": "Ghost Child",
+    "spoiler": false,
+    "media": [
+      {
+        "src": "clay-18-01.jpg",
+        "label": "Model"
+      },
+      {
+        "src": "19-rig.jpg",
+        "label": "Deform skeleton"
+      }
+    ]
+  },
+  {
+    "name": "Ghost Child — second girl",
+    "spoiler": false,
+    "media": [
+      {
+        "src": "clay-19-01.jpg",
+        "label": "Model"
+      },
+      {
+        "src": "20-rig.jpg",
+        "label": "Deform skeleton"
+      }
+    ]
+  },
+  {
+    "name": "Ghost Child — first boy",
+    "spoiler": false,
+    "media": [
+      {
+        "src": "clay-20-01.jpg",
+        "label": "Model"
+      },
+      {
+        "src": "21-rig.jpg",
+        "label": "Deform skeleton"
+      }
+    ]
+  },
+  {
+    "name": "Ghost Child — second boy",
+    "spoiler": false,
+    "media": [
+      {
+        "src": "clay-21-01.jpg",
+        "label": "Model"
+      },
+      {
+        "src": "22-rig.jpg",
+        "label": "Deform skeleton"
+      }
+    ]
+  },
+  {
+    "name": "Mr. Half",
+    "spoiler": false,
+    "media": [
+      {
+        "src": "clay-22-01.jpg",
+        "label": "Model"
+      },
+      {
+        "src": "23-rig.jpg",
+        "label": "Deform skeleton"
+      }
+    ]
+  },
+  {
+    "name": "Bad Mix",
+    "spoiler": false,
+    "media": [
+      {
+        "src": "clay-23-01.jpg",
+        "label": "Model"
+      },
+      {
+        "src": "25-rig.jpg",
+        "label": "Deform skeleton"
+      }
+    ]
+  },
+  {
+    "name": "Doll — male",
+    "spoiler": false,
+    "media": [
+      {
+        "src": "clay-24-01.jpg",
+        "label": "Model"
+      },
+      {
+        "src": "26-rig.jpg",
+        "label": "Deform skeleton"
+      }
+    ]
+  },
+  {
+    "name": "Doll — female",
+    "spoiler": false,
+    "media": [
+      {
+        "src": "clay-25-01.jpg",
+        "label": "Model"
+      },
+      {
+        "src": "27-rig.jpg",
+        "label": "Deform skeleton"
+      }
+    ]
+  },
+  {
+    "name": "Four-armed Straggler",
+    "spoiler": false,
+    "media": [
+      {
+        "src": "clay-26-01.jpg",
+        "label": "Model"
+      },
+      {
+        "src": "29-rig.jpg",
+        "label": "Deform skeleton"
+      }
+    ]
+  },
+  {
+    "name": "Missing — male",
+    "spoiler": false,
+    "media": [
+      {
+        "src": "clay-27-01.jpg",
+        "label": "Model"
+      },
+      {
+        "src": "30-rig.jpg",
+        "label": "Deform skeleton"
+      }
+    ]
+  },
+  {
+    "name": "Missing — female",
+    "spoiler": false,
+    "media": [
+      {
+        "src": "clay-28-01.jpg",
+        "label": "Model"
+      },
+      {
+        "src": "31-rig.jpg",
+        "label": "Deform skeleton"
+      }
+    ]
+  },
+  {
+    "name": "Teethers",
+    "spoiler": false,
+    "media": [
+      {
+        "src": "clay-29-01.jpg",
+        "label": "Model"
+      }
+    ]
+  },
+  {
+    "name": "Founder — high-poly sculpt",
+    "spoiler": false,
+    "media": [
+      {
+        "src": "clay-30-01.jpg",
+        "label": "Game model"
+      },
+      {
+        "src": "clay-30-02.jpg",
+        "label": "High-poly sculpt"
+      }
+    ]
+  },
+  {
+    "name": "Fret — damaged upper body",
+    "spoiler": false,
+    "media": [
+      {
+        "src": "clay-31-01.jpg",
+        "label": "Model"
+      },
+      {
+        "src": "35-rig.jpg",
+        "label": "Deform skeleton"
+      }
+    ]
+  },
+  {
+    "name": "Fret — damaged lower body",
+    "spoiler": false,
+    "media": [
+      {
+        "src": "clay-32-01.jpg",
+        "label": "Model"
+      },
+      {
+        "src": "36-rig.jpg",
+        "label": "Deform skeleton"
+      }
+    ]
+  },
+  {
+    "name": "Straggler — wrapped male",
+    "spoiler": false,
+    "media": [
+      {
+        "src": "clay-33-01.jpg",
+        "label": "Model"
+      },
+      {
+        "src": "37-rig.jpg",
+        "label": "Deform skeleton"
+      }
+    ]
+  },
+  {
+    "name": "Straggler — wrapped female",
+    "spoiler": false,
+    "media": [
+      {
+        "src": "clay-34-01.jpg",
+        "label": "Model"
+      },
+      {
+        "src": "38-rig.jpg",
+        "label": "Deform skeleton"
+      }
+    ]
+  },
+  {
+    "name": "Straggler — male variant",
+    "spoiler": false,
+    "media": [
+      {
+        "src": "clay-35-01.jpg",
+        "label": "Model"
+      }
+    ]
+  },
+  {
+    "name": "Scarecrow",
+    "spoiler": false,
+    "media": [
+      {
+        "src": "clay-36-01.jpg",
+        "label": "Model"
+      }
+    ]
+  },
+  {
+    "name": "Grunt",
+    "spoiler": false,
+    "media": [
+      {
+        "src": "clay-37-01.jpg",
+        "label": "Model"
+      }
+    ]
+  },
+  {
+    "name": "Trumpet Missing",
+    "spoiler": false,
+    "media": [
+      {
+        "src": "clay-38-01.jpg",
+        "label": "Model"
+      }
+    ]
+  },
+  {
+    "name": "Water Missing",
+    "spoiler": false,
+    "media": [
+      {
+        "src": "clay-39-01.jpg",
+        "label": "Model"
+      }
+    ]
+  },
+  {
+    "name": "Bird",
+    "spoiler": false,
+    "media": [
+      {
+        "src": "clay-40-01.jpg",
+        "label": "Model"
+      }
+    ]
+  },
+  {
+    "name": "Hurdy Gurdy bobblehead",
+    "spoiler": false,
+    "media": [
+      {
+        "src": "clay-41-01.jpg",
+        "label": "Model"
+      }
+    ]
+  },
+  {
+    "name": "Mr. Half — split variant",
+    "spoiler": true,
+    "media": [
+      {
+        "src": "clay-split-01.jpg",
+        "label": "Model"
+      }
+    ]
+  }
+]

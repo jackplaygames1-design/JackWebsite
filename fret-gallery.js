@@ -2,16 +2,11 @@ const gallery = document.querySelector("#fret-character-gallery");
 const miscGallery = document.querySelector("#fret-misc-gallery");
 const withheld = new Set([
   "Mother",
-  "Frozen Missing",
-  "Conductor Boss",
   "Conductor Boss — alternate phase",
-  "Mr. Half — split variant",
   "Straggler",
-  "Teethers",
   "Fret — first-person arms",
 ]);
-const spoilers = new Set(["Corrupted Hurdy", "Mr. Half — split variant", "Conductor Boss", "Conductor Boss — alternate phase"]);
-const misc = new Set(["Fret — damaged upper body", "Fret — damaged lower body"]);
+const misc = new Set(["Fret — damaged upper body", "Fret — damaged lower body", "Hurdy Gurdy bobblehead"]);
 
 function addCharacter(character, index) {
   const details = document.createElement("details");
@@ -38,14 +33,13 @@ function addCharacter(character, index) {
   (misc.has(character.name) ? miscGallery : gallery).append(details);
 }
 
-fetch("fret-gallery/gallery.json")
+fetch("fret-gallery/gallery-refresh.json")
   .then((response) => {
     if (!response.ok) throw new Error("Gallery unavailable");
     return response.json();
   })
   .then((characters) => {
     characters.filter(({ name }) => !withheld.has(name))
-      .map((character) => ({ ...character, spoiler: spoilers.has(character.name) }))
       .forEach(addCharacter);
     const first = gallery.querySelector("details");
     if (first && !characters[0].spoiler) first.open = true;
