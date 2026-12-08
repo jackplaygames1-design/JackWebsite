@@ -594,3 +594,65 @@ body.v2-site:not(.v2-fret) .tool-stack p { color: #c0cbd0; }
 body.v2-site:not(.v2-fret) .social-v2-grid a:nth-child(2):hover { background: #593044; }
 body.v2-site:not(.v2-fret) .social-v2-grid a:nth-child(3):hover { background: #465326; }
 body.v2-site:not(.v2-fret) .site-footer { background: #0c0a0f; }
+.v2-site .launch-hero {
+  min-height: min(740px, 82svh);
+}
+body.v2-site:not(.v2-fret) {
+  --pink: #f69c7a;
+  --acid: #ffc18e;
+  --blue: #402329;
+  --peach: #633628;
+  --paper-deep: #29161c;
+  background: #150c10;
+}
+.launch-hero .hero-actions {
+  flex-wrap: wrap;
+}
+.v2-site .launch-hero .fret-v2-overlay {
+  background: linear-gradient(90deg, #10090a 0%, #1c090bc9 38%, #16080b28 100%),
+    linear-gradient(0deg, #12090c 0%, transparent 60%);
+}
+.v2-site .launch-hero .hero-intro {
+  color: #f3dfce;
+}
+.v2-site .launch-hero .eyebrow,
+.v2-site .launch-work .eyebrow {
+  color: #ffac77;
+}
+.v2-site .launch-hero .fret-button,
+.v2-site .launch-work .fret-button {
+  background: #331316;
+  border: 1px solid #d87c58;
+  color: #fff1de;
+}
+.v2-site .launch-work {
+  background: #211014;
+  scroll-margin-top: 6rem;
+}
+.v2-site .launch-hero h1 {
+  font-size: clamp(3.6rem, 13vw, 12rem);
+  line-height: .85;
+}
+.launch-gallery {
+  display: grid;
+  gap: .75rem;
+}
+.launch-gallery details {
+  background: #180d10;
+  border: 1px solid #763e37;
+  border-radius: .5rem;
+  padding: 1rem;
+}
+.launch-gallery summary {
+  color: #ffbd91;
+  cursor: pointer;
+  font-weight: 750;
+}
+.launch-gallery figure {
+  margin: 1rem 0 0;
+}
+.launch-gallery img {
+  display: block;
+  width: 100%;
+  height: auto;
+}

@@ -7,7 +7,7 @@ window.portfolioItems = [
     "text": "Featured production work spanning character modeling, sculpting, retopology, optimization, and game-ready delivery for the stylized horror game Don't Fret.",
     "dateLabel": "2026",
     "sortOrder": 202612,
-    "status": "Upcoming",
+    "status": "Released",
     "link": "dont-fret.html",
     "linkLabel": "Open Featured Project",
     "thumbnail": "Dont Fret high quality banner.png",
@@ -4161,7 +4161,7 @@ window.portfolioCredits = [
     "text": "Character modeling, design refinement, high-poly sculpting, retopology, optimization, and game-ready asset preparation.",
     "image": "dont-fret-banner.webp",
     "alt": "Don't Fret key art",
-    "status": "In Development",
+    "status": "Released",
     "link": "dont-fret.html",
     "linkLabel": "View project page"
   },
