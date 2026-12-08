@@ -18,9 +18,7 @@ function addCharacter(character, index) {
       image.src = new URL(media.src, new URL("fret-gallery/", document.baseURI)).href;
       image.alt = `${character.name} — ${media.label}`;
       image.loading = "lazy";
-      const caption = document.createElement("figcaption");
-      caption.textContent = media.label;
-      figure.append(image, caption);
+      figure.append(image);
       details.append(figure);
     }
   });
