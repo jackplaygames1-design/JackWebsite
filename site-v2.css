@@ -716,3 +716,56 @@ body.v2-site:not(.v2-fret) {
   .work-hero { grid-template-columns: 1fr; }
   .work-cover img { height: 190px; }
 }
+
+/* Shared public-page canvas */
+body.v2-site {
+  --content: 100%;
+  --page: clamp(16px, 4vw, 8vw);
+  isolation: isolate;
+}
+body.v2-site::before {
+  content: "";
+  position: fixed;
+  inset: -10px;
+  z-index: -1;
+  pointer-events: none;
+  background: repeating-conic-gradient(#201014 0 25%, #100c0e 0 50%) 0 0 / 48px 48px;
+  transform: translate(var(--check-x, 0px), var(--check-y, 0px));
+}
+.home-hero, .about-v2-hero { min-height: 0; max-height: none; padding-block: clamp(28px, 4vw, 90px); }
+.home-hero { grid-template-columns: minmax(0, .68fr) minmax(0, 1.32fr); gap: clamp(20px, 4vw, 100px); }
+.hero-copy h2 { max-width: 13ch; margin: 0; font: 800 clamp(2.3rem, 4.2vw, 7rem)/.99 var(--font-display); letter-spacing: -.055em; }
+.home-hero .hero-gallery {
+  min-height: 0; margin: 0; display: grid;
+  grid-template-columns: 1.55fr 1fr; grid-template-rows: repeat(2, minmax(0, 1fr));
+  height: clamp(310px, 31vw, 90vh); gap: clamp(8px, 1vw, 24px);
+}
+.hero-gallery::before { display: none; }
+.hero-gallery .hero-art {
+  position: relative; inset: auto; width: 100%; height: 100%; min-width: 0;
+  transform: none; border: 1px solid #534047; border-radius: 12px; background: #09090b;
+}
+.hero-art-main { grid-row: span 2; }
+.hero-gallery .hero-art img { width: 100%; }
+.hero-gallery .art-label { inset: auto 0 0; border: 0; border-radius: 0; flex-wrap: wrap; gap: 3px 10px; }
+.hero-gallery .art-label strong { font-size: clamp(.85rem, 1vw, 1.4rem); }
+.hero-gallery .art-label small { font-size: clamp(.7rem, .8vw, 1rem); }
+.v2-site .launch-hero { min-height: clamp(320px, 32vw, 72svh); }
+.fret-v2-hero-copy { padding-block: clamp(50px, 6vw, 130px); }
+.site-header { min-height: 0; }
+.v2-fret .fret-v2-next { min-height: 0; }
+@media (max-width: 850px) {
+  .home-hero { grid-template-columns: 1fr; }
+  .hero-copy h2 { max-width: none; }
+}
+@media (max-width: 600px) {
+  .site-header { flex-wrap: wrap; gap: 10px 18px; }
+  .site-nav { flex-wrap: wrap; }
+  .home-hero .hero-gallery { height: auto; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: auto auto; }
+  .hero-gallery .hero-art { aspect-ratio: 1; }
+  .hero-gallery .hero-art-main { grid-column: span 2; grid-row: auto; aspect-ratio: 1.7; }
+  .hero-gallery .art-label { display: grid; padding: 6px 8px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  body.v2-site::before, .hero-gallery .hero-art:hover img { transform: none; }
+}
